@@ -1,8 +1,8 @@
 class Nearbox < Formula
   desc "Run Docent's agent on a cloud GPU and use it from your machine as if local"
   homepage "https://github.com/smartloop-labs/nearbox"
-  url "https://github.com/smartloop-labs/nearbox/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "2bc0c6392522469d979cc6b1b9f9cd766897c07dfc740ce6a6e89574204e5dc3"
+  url "https://github.com/smartloop-labs/nearbox/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "0a78e046de33ae19d032c06e294b83b125e4c9ef8755ad70ce640a953064a21c"
   license "BUSL-1.1"
 
   depends_on "node"
