@@ -1,8 +1,8 @@
 class Tapetum < Formula
   desc "Run Docent's agent on a cloud GPU and use it from your machine as if local"
   homepage "https://tapetum.dev"
-  url "https://github.com/smartloop-labs/tapetum/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "d23c267942f37f23233d6358e347c2e8b679c6c33f2a9c01dd9b7fa6f13c04d6"
+  url "https://github.com/smartloop-labs/tapetum/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "2f654e903504e36fa32cf5fbeb5aa7b0fd9a6c1afc3a7b4225a5d1d9b943af09"
   license "Apache-2.0"
 
   depends_on "node"
