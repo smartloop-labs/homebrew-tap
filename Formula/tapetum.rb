@@ -1,8 +1,8 @@
 class Tapetum < Formula
   desc "Local AI without the hardware: Docent's agent on a managed cloud GPU"
   homepage "https://tapetum.dev"
-  url "https://github.com/smartloop-labs/tapetum/archive/refs/tags/v0.3.1.tar.gz"
-  sha256 "f6b4a21ef0f4c28d8d580384cb6bb359c0af7c09737be721bb662856a3c1a949"
+  url "https://github.com/smartloop-labs/tapetum/archive/refs/tags/v0.3.2.tar.gz"
+  sha256 "0f6053edb2c422041aa4ad4d232ec25ba81c60e31c6bc97dd03e1446dc1b1d00"
   license "Apache-2.0"
 
   depends_on "node"
