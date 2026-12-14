@@ -1,8 +1,8 @@
 class Tapetum < Formula
-  desc "Run Docent's agent on a cloud GPU and use it from your machine as if local"
+  desc "Local AI without the hardware: Docent's agent on a managed cloud GPU"
   homepage "https://tapetum.dev"
-  url "https://github.com/smartloop-labs/tapetum/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "2f654e903504e36fa32cf5fbeb5aa7b0fd9a6c1afc3a7b4225a5d1d9b943af09"
+  url "https://github.com/smartloop-labs/tapetum/archive/refs/tags/v0.1.3.tar.gz"
+  sha256 "d77243e4334f3ea91b949dabcc0fa9ee3a20b77240bab5a98d71ca8bc430800f"
   license "Apache-2.0"
 
   depends_on "node"
@@ -18,11 +18,12 @@ class Tapetum < Formula
 
   def caveats
     <<~EOS
-      tapetum also needs, on this machine:
-        - the Luxor CLI, signed in: https://app.luxor.ai
-        - Docent: curl -fsSL https://smartloop.ai/install | sh
+      tapetum needs Docent on this machine:
+        curl -fsSL https://smartloop.ai/install | sh
 
-      Then: tapetum up   (or tapetum up a100), and run docent.
+      Then: tapetum login, tapetum up (or tapetum up l4), and run docent.
+      The sandbox and GPU box are billed to your smartloop account;
+      tapetum down when you're done.
     EOS
   end
 
