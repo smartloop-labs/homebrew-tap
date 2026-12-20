@@ -23,7 +23,7 @@ class Tapetum < Formula
       tapetum needs Docent on this machine:
         curl -fsSL https://smartloop.ai/install | sh
 
-      Then: tapetum login, tapetum up (or tapetum up l4), and run docent.
+      Then: t5m login, t5m up (or t5m up l4-ondemand), and run docent.
       t5m opens the dashboard: your models, logs and API, k9s-style.
       The sandbox and GPU box are billed to your smartloop account;
       t5m down when you're done.
