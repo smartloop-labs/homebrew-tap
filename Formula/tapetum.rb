@@ -26,12 +26,12 @@ class Tapetum < Formula
       Then: tapetum login, tapetum up (or tapetum up l4), and run docent.
       t5m opens the dashboard: your models, logs and API, k9s-style.
       The sandbox and GPU box are billed to your smartloop account;
-      tapetum down when you're done.
+      t5m down when you're done.
     EOS
   end
 
   test do
-    assert_match "tapetum up", shell_output("#{bin}/tapetum help")
+    assert_match "t5m up", shell_output("#{bin}/tapetum help")
     assert_match "t5m up", shell_output("#{bin}/t5m help")
   end
 end
