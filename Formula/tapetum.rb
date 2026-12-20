@@ -1,8 +1,8 @@
 class Tapetum < Formula
   desc "Local AI without the hardware: Docent's agent on a managed cloud GPU"
   homepage "https://tapetum.dev"
-  url "https://github.com/smartloop-labs/tapetum/archive/refs/tags/v0.5.5.tar.gz"
-  sha256 "a2e8e452b9327d9ac4c25f0f9f7cd5cb4debb98c7b41648c20fc845b7cbdf1c9"
+  url "https://github.com/smartloop-labs/tapetum/archive/refs/tags/v0.5.6.tar.gz"
+  sha256 "b7c600e664544137e071561c2d65860ae99b16f128c29b0b9b45ab6db8324774"
   license "Apache-2.0"
 
   depends_on "node"
@@ -32,6 +32,6 @@ class Tapetum < Formula
 
   test do
     assert_match "tapetum up", shell_output("#{bin}/tapetum help")
-    assert_match "tapetum up", shell_output("#{bin}/t5m help")
+    assert_match "t5m up", shell_output("#{bin}/t5m help")
   end
 end
